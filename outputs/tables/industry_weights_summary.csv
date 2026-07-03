@@ -1,0 +1,12 @@
+industry,benchmark_weight_pct,portfolio_weight_pct,active_weight_pct
+Financials,20.34,29.34,9.0
+Industrials,17.46,22.46,5.0
+Health Care,15.32,20.32,5.0
+Consumer Staples,10.12,10.12,0.0
+Consumer Discretionary,9.64,9.64,0.0
+Information Technology,7.720000000000001,17.72,9.999999999999998
+Materials,5.92,5.92,0.0
+Utilities,3.9899999999999998,3.9899999999999998,0.0
+Energy,4.6899999999999995,7.6899999999999995,3.0
+Communication,3.95,3.95,0.0
+Real Estate,0.8500000000000001,0.8500000000000001,0.0
